@@ -350,10 +350,9 @@ Execution order:
 # Loading Strategy
 
 The project currently uses:
-- Full load strategy
+- Incremental loading
 
 Future enhancement possibilities:
-- Incremental loading
 - Slowly Changing Dimensions (SCD)
 - Automated orchestration using Apache Airflow
 
