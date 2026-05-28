@@ -1,0 +1,2 @@
+TRUNCATE TABLE payroll_schema.stg_payroll
+RESTART IDENTITY;
